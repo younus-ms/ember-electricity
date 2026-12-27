@@ -311,3 +311,19 @@ python3 build/gen_app.py     # assemble Ember.html
 python3 build/verify.py      # re-run verification, update data/verify.json
 python3 build/gen_app.py     # embed the verification table in the app
 ```
+
+## لينكس / Linux
+
+```bash
+bash run.sh
+# ثم افتح http://localhost:8000/Ember.html في المتصفح
+```
+
+نفس الخطوات من شِل: السكربت يبدأ سيرفر محلي على المنفذ 8000 (غيّره بـ `PORT=9000 bash run.sh`).
+
+```bash
+bash run.sh
+# then open http://localhost:8000/Ember.html in the browser
+```
+
+The same steps from a shell: the script starts a local server on port 8000 (change it with `PORT=9000 bash run.sh`).
