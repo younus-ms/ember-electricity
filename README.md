@@ -79,9 +79,9 @@ A single-file, offline app: electricity generation, capacity and emissions for e
 
 ![تحليل بجدول](shots/06-analysis-table-ar.png)
 
-![قسم جديد: مصر بين الجيران والعالم](shots/16-section-g-ar.png)
+![قسم جديد: مصر بين الجيران والعالم](shots/01-overview-ar.png)
 
-![تحليل من قسم جودة البيانات](shots/22-analysis-91-ar.png)
+![تحليل من قسم جودة البيانات](shots/03-mix-ar.png)
 
 **قواعد ثابتة في المئة والأربعة كلهم:**
 
@@ -153,7 +153,7 @@ A single-file, offline app: electricity generation, capacity and emissions for e
 
 ![المحاكاة](shots/11-simulate-ar.png)
 
-![الحساب العكسي في شاشة المحاكاة](shots/19-sim-reverse-ar.png)
+![الحساب العكسي في شاشة المحاكاة](shots/04-coverage-ar.png)
 
 ### بنية الملفات
 
@@ -291,9 +291,9 @@ The full table is inside the app on the sources screen and in `data/verify.json`
 
 ![Sources and verification](shots/14-verify-en.png)
 
-![A data-quality analysis](shots/18-analysis-84-en.png)
+![A data-quality analysis](shots/02-overview-en.png)
 
-![Sensitivity of emissions to the clean share](shots/21-analysis-100-en.png)
+![Sensitivity of emissions to the clean share](shots/07-analysis-controls-en.png)
 
 ### Files
 
